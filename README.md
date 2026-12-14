@@ -1,4 +1,13 @@
-# FlexAutoML 🛠️
+# AutoMLPipeline
+
+Michael Fry's fork of [hengzhe-zhang/FlexAutoML](https://github.com/hengzhe-zhang/FlexAutoML) (2023): a flexible
+machine-learning pipeline (encoding, feature construction and selection, LightGBM/CatBoost tuning, ensembles).
+
+- Run: `pip install -e .` then `python breast_cancer_demo.py`.
+- Status: **portfolio**. A 2023 fork kept for reference; not maintained. Upstream README follows.
+
+---
+
 
 FlexAutoML is a comprehensive, end-to-end solution designed to streamline your machine learning pipeline tasks. Unlike
 traditional AutoML tools, which can often act as a "black box," FlexAutoML offers unparalleled flexibility. This enables
